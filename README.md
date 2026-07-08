@@ -3,6 +3,13 @@ Once at school, we went to the storage room for waste and discarded items, since
 
 I really enjoyed this project, it was probably my biggest and longest project yet. Mainly because of the PCB-it’s probably the most complex one I’ve ever designed. And I actually learned a few new things along the way.
 
+<p align="center">
+  <img src="Assets/CAD.png" alt="CAD model" width="800">
+</p>
+<p align="center">
+  <strong>Made in Fusion360</strong>
+</p>
+
 ## Features
 - it uses the [**ESP32-S3**](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) as the main microcontroller
 - Many options for disarming the system: with a passcode, fingerprint, or by tapping an **NFC/RFID** card
@@ -22,3 +29,55 @@ I really enjoyed this project, it was probably my biggest and longest project ye
 - **Buzzer** for audion feedback
 - Monitoring the main power supply, battery charging, UPS, etc.
 - And more
+
+## CAD model
+Everything is housed in a nice panel consisting of two parts: the bottom part, witch is screwed to the wall, and the top cover, witch snaps onto it. The modules and PCB are secured inside with **M3 screws** and **heat inserts**. The entire panle is set back **15 mm** from the wall to allow for smooth backlighting. The dimensions are: **height 173 mm**, **width 179 mm**, and **depth 28 mm**.
+
+## PCB
+<p align="center">
+  Schematic
+</p>
+<p align="center">
+  <img src="Assets/Schematic.png" alt="PCB schematic" width="900">
+</p>
+<p align="center">
+  PCB
+</p>
+<p align="center">
+  <img src="Assets/PCB.png" alt="PCB" width="1100">
+</p>
+<p align="center">
+  <strong>Made in KiCad</strong>
+</p>
+
+## Firmware
+This alarm panel uses [**ESPHome**](https://esphome.io/) firmware. It is programmed via the **USB-C** port. A lot of things can be configured directly in [**Home Assistant**](https://www.home-assistant.io/). Once the project will be finished, I’ll publish a detailed description of the features, functions and instructions on how to set it up.
+
+## BOM
+You can find it in .csv format [here](https://github.com/Matyas604/Security-Alarm-Panel/blob/main/BOM.csv).
+
+## License
+This project is licensed under the GNU GPL v3.
+```
+Matyas604/Security-Alarm-Panel - Smart Security Panel for Home Assistant
+Copyright (C) 2026 Matyáš Caha
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+```
+
+<hr>
+
+<p align="center">
+  Made with ❤️ by <a href="https://github.com/Matyas604">@Matyas604</a>
+</p>
