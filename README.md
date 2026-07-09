@@ -50,6 +50,14 @@ Everything is housed in a nice panel consisting of two parts: the bottom part, w
   <strong>Made in KiCad</strong>
 </p>
 
+## Poster
+<p align="center">
+  <img src="Assets/Poster.png" alt="Poster" width="500">
+</p>
+<p align="center">
+  <strong>Made in Figma</strong>
+</p>
+
 ## Firmware
 This alarm panel uses [**ESPHome**](https://esphome.io/) firmware. It is programmed via the **USB-C** port. A lot of things can be configured directly in [**Home Assistant**](https://www.home-assistant.io/). Once the project will be finished, I’ll publish a detailed description of the features, functions and instructions on how to set it up.
 
