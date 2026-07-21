@@ -32,6 +32,15 @@ I really enjoyed this project, it was probably my biggest and longest project ye
 
 ## CAD model
 Everything is housed in a nice panel consisting of two parts: the bottom part, witch is screwed to the wall, and the top cover, witch snaps onto it. The modules and PCB are secured inside with **M3 screws** and **heat inserts**. The entire panle is set back **15 mm** from the wall to allow for smooth backlighting. The dimensions are: **height 173 mm**, **width 179 mm**, and **depth 28 mm**.
+<p align="center">
+  <img src="Assets/CAD front.png" alt="CAD model" width="800">
+</p>
+<p align="center">
+  <img src="Assets/CAD inside.png" alt="CAD model" width="800">
+</p>
+<p align="center">
+  <strong>Made in Fusion360</strong>
+</p>
 
 ## PCB
 <p align="center">
@@ -59,7 +68,13 @@ Everything is housed in a nice panel consisting of two parts: the bottom part, w
 </p>
 
 ## Firmware
-This alarm panel uses [**ESPHome**](https://esphome.io/) firmware. It is programmed via the **USB-C** port. A lot of things can be configured directly in [**Home Assistant**](https://www.home-assistant.io/). Once the project will be finished, I’ll publish a detailed description of the features, functions and instructions on how to set it up.
+This alarm panel uses [**ESPHome**](https://esphome.io/) firmware. It is programmed via the **USB-C** port. A lot of things can be configured directly in [**Home Assistant**](https://www.home-assistant.io/). Once the project will be finished, I’ll publish a detailed description of the features, functions and instructions on how to set it up. You can view the entire code [here](https://github.com/Matyas604/Security-Alarm-Panel/blob/main/Firmware/security-alarm-panel.yaml). The code is quite long—it has 848 lines. Here is an example from the code that automatically adjusts the brightness of the panel backlight and display based on the room lighting:
+<p align="center">
+  <img src="Assets/Firmware.png" alt="Firmware" width="800">
+</p>
+<p align="center">
+  <strong>Made in ESPHome Device Builder</strong>
+</p>
 
 ## BOM
 You can find it in .csv format [here](https://github.com/Matyas604/Security-Alarm-Panel/blob/main/BOM.csv).
